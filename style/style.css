@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+#header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.white {
+    color: #f4f4f4;
+}
+
+#menu a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#menu a:hover {
+    text-decoration: underline;
+}
+
+#content {
+    padding: 20px;
+}
+
+.post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.img-post {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+}
+
+.formulario input, .formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+#footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/**
+    *****ABA DE P*****
+    **/
+.grid-projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .caixa-projeto {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+
+    .caixa-projeto:hover {
+      transform: scale(1.02);
+    }
+
+    .caixa-projeto img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .caixa-projeto h3 {
+      margin-top: 0;
+    }
+
+    .caixa-projeto a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .caixa-projeto a:hover {
+      text-decoration: underline;
+    }
+    /**
+    *****ABA DE CURSOS*****
+    **/
+      .grid-cursos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .caixa-curso {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+
+    .caixa-curso:hover {
+      transform: scale(1.02);
+    }
+
+    .caixa-curso h3 {
+      margin-top: 0;
+    }
+
+    .caixa-curso p {
+      margin: 5px 0;
+    }
+
+    /**
+    *****REDES*****
+    **/
+    .redes-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    .rede-box {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .rede-box:hover {
+      transform: scale(1.05);
+    }
+
+    .rede-box img {
+      width: 50px;
+      margin-bottom: 10px;
+    }
+
+    .rede-box a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .rede-box a:hover {
+      text-decoration: underline;
+    }
